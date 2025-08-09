@@ -73,6 +73,8 @@ function addToOrder() {
   for (const item of items) {
     let status = { status: "pending" };
     Object.assign(item, status);
+    let tablenumber = { tablenumber: "T8" };
+    Object.assign(item, tablenumber);
   }
   const orderStorage = localStorage.getItem("orders");
   let orderItems;
